@@ -1,0 +1,64 @@
+BRISC 2025 - FINAL WEEK 01 DATASET AUDIT
+============================================================
+
+1. DATASET INVENTORY
+----------------------------------------
+Classification Images: 6000
+Segmentation Images: 4793
+Segmentation Image-Mask Pairs: 4793
+Total Manifest Records: 10793
+
+2. CLASSIFICATION CATEGORY COUNTS
+----------------------------------------
+TEST - glioma: 254
+TEST - meningioma: 306
+TEST - no_tumor: 140
+TEST - pituitary: 300
+TRAIN - glioma: 1147
+TRAIN - meningioma: 1329
+TRAIN - no_tumor: 1067
+TRAIN - pituitary: 1457
+
+3. ANNOTATION COVERAGE
+----------------------------------------
+Matched Segmentation Pairs: 4793
+Train Matched Pairs: 3933
+Test Matched Pairs: 860
+Images without masks: 0
+Masks without images: 0
+Dimension mismatch exclusions: 0
+Coverage is reported within the segmentation inventory.
+It is not assumed that all classification images have masks.
+
+4. PATIENT IDENTIFIER AND SLICE AUDIT
+----------------------------------------
+Records with Patient IDs: 0
+Records with Slice Counts: 0
+Patient IDs: Not Available in source dataset.
+Patient-wise slice counts: Not Available in source dataset.
+
+5. IMAGE-MASK ALIGNMENT
+----------------------------------------
+Filename matching and dimension matching were checked by the inventory script.
+Visually inspected sample image available: True
+One sample was visually inspected. This does not verify all image-mask annotations.
+Full medical annotation correctness is not established.
+
+6. EXCLUSION SUMMARY
+----------------------------------------
+Total Excluded Records: 0
+
+7. FINAL USABLE COUNTS
+----------------------------------------
+Usable Classification Images: 6000
+Usable Segmentation Pairs: 4793
+Total Usable Manifest Records: 10793
+
+8. WEEK 01 DELIVERABLES
+----------------------------------------
+Manifest: C:\Users\Krupali\PycharmProjects\Brain_Tumor_Hybrid_DL_BRISC\reports\dataset_manifest.csv
+Excluded Records: C:\Users\Krupali\PycharmProjects\Brain_Tumor_Hybrid_DL_BRISC\reports\excluded_images.csv
+Final Audit: C:\Users\Krupali\PycharmProjects\Brain_Tumor_Hybrid_DL_BRISC\reports\dataset_audit_report.txt
+Visual Sample: C:\Users\Krupali\PycharmProjects\Brain_Tumor_Hybrid_DL_BRISC\reports\visual_alignment_sample.png
+
+WEEK 01 AUDIT REPORT GENERATED SUCCESSFULLY.
